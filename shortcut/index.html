@@ -141,6 +141,7 @@
                                         role="button" aria-haspopup="true" aria-expanded="false">网络<span
                         class="caret"></span></a>
                     <ul class="dropdown-menu">
+                        <li><a href="/ip/">IP地址归属地查询</a></li>
                         <li><a href="/websocket/">Websocket测试</a></li>
                         <li><a href="/browserinfo/">获取浏览器信息</a></li>
                         <li><a href="/dns/">公共DNS</a></li>
@@ -296,10 +297,14 @@
                 $("#url").focus();
                 return;
             }
-            var content = "[InternetShortcut]
-URL=" + url + "
-Prop3=19,2
-IconIndex=1
+            var content = "[InternetShortcut]
+
+URL=" + url + "
+
+Prop3=19,2
+
+IconIndex=1
+
 ";
             var blob = new Blob([content], { type: "application/octet-stream" });
             var a = document.createElement("a");

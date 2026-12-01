@@ -2,14 +2,16 @@
 
 纯前端静态在线工具箱，无 PHP 或后端运行环境依赖，可直接部署至任意静态托管平台。
 
-## 分支说明
+## 功能说明
 
-- `master`（当前分支）：纯静态版本，共包含 154 个页面（原 147 个纯前端工具与对照表页面 + 7 个已改造为纯前端 JS 的工具：`uuid`、`guid`、`md5`、`camelcase`、`shortcut`、`favicon`、`refresh`）。
-- `dynamic`：ThinkPHP 8.0 动态版源码、静态构建脚本 `build-static.py`，以及单独隔离的 11 个依赖服务端或受 CORS 限制的工具模板（`pending-bc/`）。
+共包含 **155 个静态页面**，全部在浏览器端完成处理：
+- **147 个纯前端工具与对照表页面**
+- **7 个纯前端化改造工具**：`uuid`、`guid`、`md5`、`camelcase`、`shortcut`、`favicon`、`refresh`
+- **1 个纯离线 IP 归属地查询工具（`/ip/`）**：内置纯真 `QQWry.dat` 离线数据库（位于 `static/data/QQWry.dat`），输入 IPv4 地址后在浏览器本地通过 `DataView` + `TextDecoder('gbk')` 完成检索，无外部网络请求。
 
 ## 本地预览
 
-使用任意静态文件服务器即可预览（根目录直接指向仓库根目录）：
+使用任意 HTTP 静态服务器即可预览（`/ip/` 需通过 HTTP/HTTPS 协议加载本地 `QQWry.dat`）：
 
 ```bash
 npx serve .
@@ -24,9 +26,3 @@ python -m http.server 8080
 - Cloudflare Pages
 - Vercel
 - Nginx（将 `root` 指向仓库目录并配置 `404.html`）
-
-## 已移除的服务端工具
-
-以下原动态版工具因依赖服务端抓取、离线库或受浏览器 CORS 限制，未包含在本分支中（完整模板与说明保存在 `dynamic` 分支的 `pending-bc/` 目录）：
-- **Group B（可改用支持 CORS 的公共接口）**：`ip`、`whois`、`lishishangdejintian`
-- **Group C（需服务端或 Serverless 代理）**：`caiji`、`chameta`、`checkkeyword`、`checkurl`、`gzip`、`webstatus`、`checkweixin`、`chaicp`

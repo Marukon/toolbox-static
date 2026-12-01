@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>IP地址查询,服务器IP地理位置查询,域名查IP-在线工具箱</title>
+    <meta name="applicable-device" content="pc,mobile" />
+    <meta http-equiv="Cache-Control" content="no-transform" />
+    <meta http-equiv="Cache-Control" content="no-siteapp" />
+    <meta name="keywords" content="IP地址查询,服务器IP地理位置查询,域名查IP" />
+    <meta name="description" content="IP地址查询,服务器IP地理位置查询,域名IP查询,本机IP地址查询" /><meta name="description" content="IP地址查询工具，可以根据您输入的IP地址，查询到对应IP所处的地理位置，还能根据您输入的域名，可以解析域名出真实IP地址和服务器的地理位置以及本机真实ip地址，希望对大家有帮助" />
+    <meta name="description" content="IP地址查询,服务器IP地理位置查询,域名IP查询,本机IP地址查询" /><meta name="description" content="IP地址查询工具，可以根据您输入的IP地址，查询到对应IP所处的地理位置，还能根据您输入的域名，可以解析域名出真实IP地址和服务器的地理位置以及本机真实ip地址，希望对大家有帮助" />
+    <meta name="renderer" content="webkit" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="/favicon.ico" mce_href="/favicon.ico" type="image/x-icon" />
+    <link href="/static/style/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/static/style/tool.css" rel="stylesheet" type="text/css" />
+    <!--[if lt IE 9]><script src="//apps.bdimg.com/libs/html5shiv/3.7/html5shiv.min.js"></script><script src="//apps.bdimg.com/libs/respond.js/1.4.2/respond.min.js"></script><![endif]--><!---->
+</head>
+
+<body><div class="navbar navbar-default navbar-static-top navbar-fixed-top">
+    <div class="jz container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                    aria-expanded="false" aria-controls="navbar"><span class="sr-only">在线工具箱</span> <span
+                    class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+            <a class="navbar-brand" href="/" title="在线工具箱"><em class="logo_ico glyphicon glyphicon-wrench"></em>在线工具箱</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse" role="navigation">
+            <ul class="nav navbar-nav" id="top_menu">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">JSON工具<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/json/">Json超级工具</a></li>
+                        <!-- <li><a href="/jsonview/">Json格式化</a></li> -->
+                        <li><a href="/jsonudview/"> Json格式化(上下)</a></li>
+                        <li><a href="/jsonlrview/">Json格式化(左右)</a></li>
+                        <li><a href="/jsonzip/">Json在线压缩转义</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/json2cs/">Json生成C#实体类</a></li>
+                        <li><a href="/json2java/"> Json生成Java实体类</a></li>
+                        <li><a href="/json2go/">Json生成Go结构体</a></li>
+                        <li><a href="/sql2java/">SQL转Java实体类</a></li>
+                        <li><a href="/json2xml/">XML和Json在线互转</a></li>
+                        <li><a href="/excel2json/">Excel/CSV转Json格式</a></li>
+                        <li><a href="/json2excel/">Json转Excel/CSV格式</a></li>
+                        <li><a href="/json2get/">JSON和GET参数互转</a></li>
+                        <li><a href="/json2yaml/">JSON转YAML</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">格式化转换<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/formathtml/">HTML格式化/压缩</a></li>
+                        <li><a href="/formatcss/" style="color:#f30"> CSS格式化/压缩</a></li>
+                        <li><a href="/formatjs/">JS格式化/压缩</a></li>
+                        <li><a href="/endecodejs/">JS加密/解密</a></li>
+                        <li><a href="/confundirjs/"> JS代码混合加密</a></li>
+                        <li><a href="/formatsql/">SQL压缩/格式化</a></li>
+                        <li><a href="/formatphp/">PHP代码格式化工具</a></li>
+                        <li><a href="/formatxml/">XML压缩/格式化 </a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/htmloutjs/" style="color:#f30">Html/JS互转</a></li>
+                        <li><a href="/htmlescape/"> Html转义工具</a></li>
+                        <li><a href="/html2cj/"> Html转C#/JSP</a></li>
+                        <li><a href="/html2php/">Html转PHP代码</a></li>
+                        <li><a href="/html2all/">Html转ASP/Perl</a></li>
+                        <li><a href="/htmlfromcsv/">Excel转HTML表格</a></li>
+                        <li><a href="/htmltable/">Html表格生成器</a></li>
+                        <li><a href="/htmlmarkdown/">HTML/MarkDown互转</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/regex/" style="color:green">正则表达式测试工具</a></li>
+                        <li><a href="/regexcode/">正则生成代码</a></li>
+                        <li><a href="/formatfilter/">Html过滤工具</a></li>
+                        <li><a href="/runjs/">运行Js/html/css</a></li>
+                        <li><a href="/xpath/">Xpath工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">加解密编码<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/md5/">MD5加密工具</a></li>
+                        <li><a href="/urlcode/">URL网址16进制加密</a></li>
+                        <li><a href="/urlthunder/">迅雷旋风URL加解密</a></li>
+                        <li><a href="/base64/"> Base64加密/解密</a></li>
+                        <li><a href="/escape/">Escape加密/解密</a></li>
+                        <li><a href="/deencrypt/">对称加密/解密</a></li>
+                        <li><a href="/shaencrypt/">SHA/SHA256加密</a></li>
+                        <li><a href="/allencrypt/">散列/哈希加密大全</a></li>
+                        <li><a href="/morse/">摩尔斯电码加解密</a></li>
+                        <li><a href="/password/">密码生成器</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/uuid/">UUID在线生成</a></li>
+                        <li><a href="/guid/">GUID在线生成</a></li>
+                        <li><a href="/qrcode/" style="color:#f00">二维码生成器</a></li>
+                        <li><a href="/barcode/">条形码生成器</a></li>
+                        <!-- <li><a href="/ip2long/">IP/数字地址转换</a></li> -->
+                        <li><a href="/img2base64/"> 图片转Base64</a></li>
+                        <li><a href="/utf8/">UTF-8转GBK</a></li>
+                        <li><a href="/unicode/">Unicode/ASCII转换</a></li>
+                        <li><a href="/ascii/">ASCII编码/解码</a></li>
+                        <li><a href="/urlencode/">URL编码/解码</a></li>
+                        <li><a href="/keyboardcode/">KeyCode键盘按键码</a></li>
+                        <li><a href="/androidkeycode/">Android按键码</a></li>
+                        <li><a href="/keyboardtest/">键盘测试工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">文本数字<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/editor/">Html在线编辑器</a></li>
+                        <li><a href="/autoformat/" style="color:#f30"> 文章自动排版</a></li>
+                        <li><a href="/jianfan/">简繁字体转换</a></li>
+                        <li><a href="/pinyin/">汉字转为拼音</a></li>
+                        <li><a href="/huoxingwen/">火星文转换器</a></li>
+                        <li><a href="/txtreplace/">文本内容替换</a></li>
+                        <li><a href="/textdiff/"> 文本内容对比</a></li>
+                        <li><a href="/txtcount/">在线统计字数工具</a></li>
+                        <li><a href="/quchong/">内容去重工具</a></li>
+                        <li><a href="/wenzitexiao/">文字特效工具</a></li>
+                        <li><a href="/zipstringtext/">字符串文本压缩工具</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/camelcase/" style="color:blue">驼峰与下划线互转</a></li>
+                        <li><a href="/quanbaojiao/">全角半角转换</a></li>
+                        <li><a href="/enlower/">英文字母大小写转换</a></li>
+                        <li><a href="/rmbdaxie/">人民币大写转换工具</a></li>
+                        <li><a href="/random/">随机数生成器</a></li>
+                        <li><a href="/timestamp/"> 时间戳在线转换</a></li>
+                        <li><a href="/hexconvert/">常用进制转换工具</a></li>
+                        <li><a href="/hexrgb/"> RGB颜色在线转换</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">网络<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/ip/">IP地址归属地查询</a></li>
+                        <li><a href="/websocket/">Websocket测试</a></li>
+                        <li><a href="/browserinfo/">获取浏览器信息</a></li>
+                        <li><a href="/dns/">公共DNS</a></li>
+                        <li><a href="/alldns/">各地区公共DNS</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">站长<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/htaccess2nginx/" style="color:green">htaccess转nginx</a></li>
+                        <li><a href="/shortcut/">生成桌面快捷方式</a></li>
+                        <li><a href="/px2rem/">rem与px转换工具</a></li>
+                        <li><a href="/favicon/">在线制作ico图标</a></li>
+                        <li><a href="/createmeta/">生成网页Meta标签</a></li>
+                        <li><a href="/refresh/">在线定时刷新网址</a></li>
+                        <li><a href="/tiaoseban/">在线调色板</a></li>
+                        </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">计算<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/nianlvli/">利率计算器在线</a></li>
+                        <li><a href="/subnetmask/">子网掩码计算器</a></li>
+                        <li><a href="/calculator/">在线科学计算器</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">其他<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/tuya/">在线涂鸦画板</a></li>
+                        <li><a href="/shizhong/">在线时钟</a></li>
+                        <li><a href="/timezone/">时区在线转换</a></li>
+                        <li><a href="/capital/">世界各国首都查询</a></li>
+                        <li><a href="/currency/">世界各地货币查询</a></li>
+                        <li><a href="/areacode/">世界各国区号时差查询</a></li>
+                        <li><a href="/jieri/">世界节日查询</a></li>
+                        <li><a href="/shaoshuminzu/">全国少数民族分布查询</a></li>
+                        <li><a href="/chaodai/">中国历史朝代时间查询表</a></li>
+                        <li><a href="/tesufuhao/">特殊符号大全</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">对照列表<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/useragent/">常用User-Agent</a></li>
+                        <li><a href="/contenttype/">Content-Type对照表</a></li>
+                        <li><a href="/requestmethod/">Request请求大全</a></li>
+                        <li><a href="/httpheader/">HTTP请求头大全</a></li>
+                        <li><a href="/pagecode/"> HTTP状态码</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/asciicode/">ASCII对照表</a></li>
+                        <li><a href="/htmlescapechar/">HTML特殊字符转义</a></li>
+                        <li><a href="/ports/">常见端口大全</a></li>
+                        <li><a href="/bootstrapicon/">Bootstrap字体图标</a></li>
+                        <li><a href="/androidmanifest/"> Android Manifest权限大全</a></li>
+                        <li><a href="/linuxcmd/">Linux常用命令大全</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script>var _hmt=_hmt||[];!function(){var e=document.createElement("script");e.src="https://hm.baidu.com/hm.js?3cac3b804824023eab6a7154c37a23c1";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}()</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T510L8HTF9"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-T510L8HTF9")</script>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col10main">
+                <div class="accordion" id="accordion2">
+                    <div class="accordion-group">
+                        <ul class="nav nav-tabs hbflag">
+                            <li role="presentation" class="active"><a href="/ip/">IP地址归属地查询</a></li>
+                            <li role="presentation"><a href="/websocket/">Websocket测试</a></li>
+                            <li role="presentation"><a href="/browserinfo/">获取浏览器信息</a></li>
+                        </ul>
+                        <div class="panel">
+                            <form id="ip" class="form-horizontal" onsubmit="chaip();return false;">
+                                <div class="form-group mt10">
+                                    <div class="col-sm-6 col-md-offset-3 form-inline"><label>IP 地址查询：</label> <input
+                                            type="text" id="ip_address" name="ip" tabindex="1" class="form-control"
+                                            size="30" placeholder="输入要查询的 IPv4 地址（离线库）" value="" /><input type="button"
+                                            value="查询" id="ut2dt" tabindex="2" class="btn btn-success"
+                                            onclick="chaip()" /></div>
+                                </div>
+                            </form>
+                            <div class="form-group">
+                                <div class="col-md-12" id="ip_result_box" style="display:none;">
+                                    <p class="text-l panel-content-text">IP [<span id="res_ip_label"></span>] 的位置信息</p>
+                                    <table class="table table-hover table-bordered table-striped">
+                                        <tbody>
+                                            <tr class="bg-ddd">
+                                                <td class="text-c">查询 IP</td>
+                                                <td class="text-c">规范 IP</td>
+                                                <td class="text-c">数字地址</td>
+                                                <td class="text-c">所处IP段范围</td>
+                                                <td class="text-c">IP的物理位置</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="text-c" id="res_ip"></td>
+                                                <td class="text-c" id="res_domain"></td>
+                                                <td class="text-c" id="res_long"></td>
+                                                <td class="text-c" id="res_fw"></td>
+                                                <td class="text-c f14" id="res_city"></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="col-md-12" id="ip_status_box" style="display:none;">
+                                    <p id="ip_status_msg" style="color:red;text-align:center"></p>
+                                </div>
+                            </div>
+                            <script>
+var _qqwryBuf = null;
+var _gbkDecoder = new TextDecoder("gbk");
+
+function ipv4ToUint32(ip) {
+    var parts = ip.trim().split(".");
+    if (parts.length !== 4) return null;
+    var num = 0;
+    for (var i = 0; i < 4; i++) {
+        if (!/^\\d+$/.test(parts[i])) return null;
+        var n = parseInt(parts[i], 10);
+        if (n < 0 || n > 255) return null;
+        num = ((num << 8) | n) >>> 0;
+    }
+    return num;
+}
+
+function uint32ToIp(n) {
+    return [(n >>> 24) & 255, (n >>> 16) & 255, (n >>> 8) & 255, n & 255].join(".");
+}
+
+function getIpRangeClass(ipNum) {
+    var first = (ipNum >>> 24) & 255;
+    if (first >= 1 && first <= 126) return "1.0.0.1 - 126.255.255.254";
+    if (first >= 128 && first <= 191) return "128.0.0.1 - 191.255.255.254";
+    if (first >= 192 && first <= 223) return "192.0.0.1 - 223.255.255.254";
+    return "-";
+}
+
+function readUint32LE(view, offset) {
+    return view.getUint32(offset, true);
+}
+
+function readUint24LE(view, offset) {
+    return view.getUint8(offset) | (view.getUint8(offset + 1) << 8) | (view.getUint8(offset + 2) << 16);
+}
+
+function readCString(bytes, offset) {
+    var end = offset;
+    while (end < bytes.length && bytes[end] !== 0) end++;
+    return {
+        text: _gbkDecoder.decode(bytes.subarray(offset, end)),
+        nextOffset: end + 1
+    };
+}
+
+function readArea(view, bytes, offset) {
+    var flag = view.getUint8(offset);
+    if (flag === 0) return "";
+    if (flag === 1 || flag === 2) {
+        var ptr = readUint24LE(view, offset + 1);
+        return ptr === 0 ? "" : readCString(bytes, ptr).text;
+    }
+    return readCString(bytes, offset).text;
+}
+
+function queryQQWry(buffer, ipNum) {
+    var view = new DataView(buffer);
+    var bytes = new Uint8Array(buffer);
+    var firstIp = readUint32LE(view, 0);
+    var lastIp = readUint32LE(view, 4);
+    var totalIp = Math.floor((lastIp - firstIp) / 7);
+
+    var l = 0, u = totalIp, findIp = lastIp;
+    while (l <= u) {
+        var i = Math.floor((l + u) / 2);
+        var recOffset = firstIp + i * 7;
+        var beginIp = readUint32LE(view, recOffset);
+        if (ipNum < beginIp) {
+            u = i - 1;
+        } else {
+            var dataOffset = readUint24LE(view, recOffset + 4);
+            var endIp = readUint32LE(view, dataOffset);
+            if (ipNum > endIp) {
+                l = i + 1;
+            } else {
+                findIp = recOffset;
+                break;
+            }
+        }
+    }
+
+    var begin = readUint32LE(view, findIp);
+    var offset = readUint24LE(view, findIp + 4);
+    var end = readUint32LE(view, offset);
+    var flag = view.getUint8(offset + 4);
+    var country = "", area = "";
+
+    if (flag === 1) {
+        var countryOffset = readUint24LE(view, offset + 5);
+        var flag2 = view.getUint8(countryOffset);
+        if (flag2 === 2) {
+            country = readCString(bytes, readUint24LE(view, countryOffset + 1)).text;
+            area = readArea(view, bytes, countryOffset + 4);
+        } else {
+            var res1 = readCString(bytes, countryOffset);
+            country = res1.text;
+            area = readArea(view, bytes, res1.nextOffset);
+        }
+    } else if (flag === 2) {
+        country = readCString(bytes, readUint24LE(view, offset + 5)).text;
+        area = readArea(view, bytes, offset + 8);
+    } else {
+        var res2 = readCString(bytes, offset + 4);
+        country = res2.text;
+        area = readArea(view, bytes, res2.nextOffset);
+    }
+
+    if (country === " 无效" || country === "CZ88.NET") country = "未知";
+    if (area === "无效" || area === " CZ88.NET" || area === "CZ88.NET") area = "";
+    return {
+        beginIp: uint32ToIp(begin),
+        endIp: uint32ToIp(end),
+        location: (country + " " + area).trim()
+    };
+}
+
+function loadQQWry() {
+    if (_qqwryBuf) return Promise.resolve(_qqwryBuf);
+    return fetch("/static/data/QQWry.dat").then(function (resp) {
+        if (!resp.ok) throw new Error("数据库加载失败: HTTP " + resp.status);
+        return resp.arrayBuffer();
+    }).then(function (buf) {
+        _qqwryBuf = buf;
+        return buf;
+    });
+}
+
+function chaip() {
+    var ip = ($("input[name='ip']").val() || "").trim();
+    if (!ip) {
+        pcjson_com_msg($("#ip_address"), "请输入要查询的 IPv4 地址");
+        return false;
+    }
+    var ipNum = ipv4ToUint32(ip);
+    if (ipNum === null) {
+        pcjson_com_msg($("#ip_address"), "请输入正确的 IPv4 地址（如 8.8.8.8）");
+        return false;
+    }
+    $("#ip_result_box").hide();
+    $("#ip_status_msg").css("color", "#666").text("正在加载本地离线 IP 数据库...");
+    $("#ip_status_box").show();
+
+    loadQQWry().then(function (buf) {
+        var res = queryQQWry(buf, ipNum);
+        var normIp = uint32ToIp(ipNum);
+        $("#res_ip_label, #res_ip").text(ip);
+        $("#res_domain").text(normIp);
+        $("#res_long").text(String(ipNum));
+        $("#res_fw").text(res.beginIp + " - " + res.endIp + " (" + getIpRangeClass(ipNum) + ")");
+        $("#res_city").text(res.location || "未知");
+        $("#ip_status_box").hide();
+        $("#ip_result_box").show();
+    }).catch(function (err) {
+        $("#ip_status_msg").css("color", "red").text("离线数据库加载失败（请通过 HTTP 静态服务器访问）：" + err.message);
+        $("#ip_status_box").show();
+    });
+    return false;
+}
+
+$(function () {
+    var ua = navigator.userAgent || "";
+    var osMatch = ua.match(/Windows[^;)]*|Mac OS X[^;)]*|Linux[^;)]*|Android[^;)]*|iPhone OS[^;)]*/i);
+    var brMatch = ua.match(/(Edg|Chrome|Firefox|Safari|Opera)\/[\d.]+/i);
+    $("#local_os").text(osMatch ? osMatch[0] : "Unknown");
+    $("#local_browser").text(brMatch ? brMatch[0] : "Unknown");
+});
+</script>
+                            <div class="form-group" style="margin-top:50px">
+                                <div class="col-sm-12">
+                                    <div id="randomNumbers" class="alert blue alert-info f14">模式：<label class="label-color">纯离线本地查询（内置 QQWry.dat）</label> &nbsp;&nbsp;操作系统：<label class="label-color" id="local_os"></label>&nbsp;&nbsp;浏览器：<label class="label-color" id="local_browser"></label></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-group"> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script/jquery-1.11.3.min.js" type="text/javascript"></script>
+    <script src="/static/script/bootstrap.min.js" type="text/javascript"></script>
+    <script src="/static/script/tool.js" type="text/javascript"></script>
+    <script src="/static/script/func.js" type="text/javascript"></script><div class="container" id="foot-history">
+    <div class="row">
+        <div class="col-md-12"><span>您的足迹：</span><span id="visit_history"></span></div>
+        <div class="col-md-12" style="margin-top:10px"><!-- 广告区1 --></div>
+    </div>
+</div>
+    <div class="copyright" id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12"><span>Copyright ©<span id="copyright-year">2026</span><script>document.getElementById("copyright-year").textContent=new Date().getFullYear();</script> <a href="/">在线工具箱</a></span></div>
+        </div>
+    </div>
+</div>
+<a class="gotop" href="#top" title="返回顶部" style="display: none;"><span class="arrow"></span><span
+        class="arrow lit"></span></a>
+</body>
+
+</html>
