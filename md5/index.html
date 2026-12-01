@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>MD5在线加密,MD5加密工具,16位32位不可逆加密-在线工具箱</title>
+    <meta name="applicable-device" content="pc,mobile" />
+    <meta http-equiv="Cache-Control" content="no-transform" />
+    <meta http-equiv="Cache-Control" content="no-siteapp" />
+    <meta name="keywords" content="MD5在线加密,MD5加密工具,不可逆加密,16位及32位加密工具" />
+    <meta name="description" content="MD5在线加密工具为您提供MD5在线加密,MD5加密工具,不可逆加密,16位及32位加密工具,实现32位大小写加密和16位大小写加密,可根据不同md5加密需求,选择不同的加密算法,MD5在线加密算法工具等" />
+    <meta name="renderer" content="webkit" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="/favicon.ico" mce_href="/favicon.ico" type="image/x-icon" />
+    <link href="/static/style/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/static/style/tool.css" rel="stylesheet" type="text/css" />
+    <!--[if lt IE 9]><script src="//apps.bdimg.com/libs/html5shiv/3.7/html5shiv.min.js"></script><script src="//apps.bdimg.com/libs/respond.js/1.4.2/respond.min.js"></script><![endif]--><!---->
+</head>
+
+<body><div class="navbar navbar-default navbar-static-top navbar-fixed-top">
+    <div class="jz container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                    aria-expanded="false" aria-controls="navbar"><span class="sr-only">在线工具箱</span> <span
+                    class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+            <a class="navbar-brand" href="/" title="在线工具箱"><em class="logo_ico glyphicon glyphicon-wrench"></em>在线工具箱</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse" role="navigation">
+            <ul class="nav navbar-nav" id="top_menu">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">JSON工具<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/json/">Json超级工具</a></li>
+                        <!-- <li><a href="/jsonview/">Json格式化</a></li> -->
+                        <li><a href="/jsonudview/"> Json格式化(上下)</a></li>
+                        <li><a href="/jsonlrview/">Json格式化(左右)</a></li>
+                        <li><a href="/jsonzip/">Json在线压缩转义</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/json2cs/">Json生成C#实体类</a></li>
+                        <li><a href="/json2java/"> Json生成Java实体类</a></li>
+                        <li><a href="/json2go/">Json生成Go结构体</a></li>
+                        <li><a href="/sql2java/">SQL转Java实体类</a></li>
+                        <li><a href="/json2xml/">XML和Json在线互转</a></li>
+                        <li><a href="/excel2json/">Excel/CSV转Json格式</a></li>
+                        <li><a href="/json2excel/">Json转Excel/CSV格式</a></li>
+                        <li><a href="/json2get/">JSON和GET参数互转</a></li>
+                        <li><a href="/json2yaml/">JSON转YAML</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">格式化转换<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/formathtml/">HTML格式化/压缩</a></li>
+                        <li><a href="/formatcss/" style="color:#f30"> CSS格式化/压缩</a></li>
+                        <li><a href="/formatjs/">JS格式化/压缩</a></li>
+                        <li><a href="/endecodejs/">JS加密/解密</a></li>
+                        <li><a href="/confundirjs/"> JS代码混合加密</a></li>
+                        <li><a href="/formatsql/">SQL压缩/格式化</a></li>
+                        <li><a href="/formatphp/">PHP代码格式化工具</a></li>
+                        <li><a href="/formatxml/">XML压缩/格式化 </a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/htmloutjs/" style="color:#f30">Html/JS互转</a></li>
+                        <li><a href="/htmlescape/"> Html转义工具</a></li>
+                        <li><a href="/html2cj/"> Html转C#/JSP</a></li>
+                        <li><a href="/html2php/">Html转PHP代码</a></li>
+                        <li><a href="/html2all/">Html转ASP/Perl</a></li>
+                        <li><a href="/htmlfromcsv/">Excel转HTML表格</a></li>
+                        <li><a href="/htmltable/">Html表格生成器</a></li>
+                        <li><a href="/htmlmarkdown/">HTML/MarkDown互转</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/regex/" style="color:green">正则表达式测试工具</a></li>
+                        <li><a href="/regexcode/">正则生成代码</a></li>
+                        <li><a href="/formatfilter/">Html过滤工具</a></li>
+                        <li><a href="/runjs/">运行Js/html/css</a></li>
+                        <li><a href="/xpath/">Xpath工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">加解密编码<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/md5/">MD5加密工具</a></li>
+                        <li><a href="/urlcode/">URL网址16进制加密</a></li>
+                        <li><a href="/urlthunder/">迅雷旋风URL加解密</a></li>
+                        <li><a href="/base64/"> Base64加密/解密</a></li>
+                        <li><a href="/escape/">Escape加密/解密</a></li>
+                        <li><a href="/deencrypt/">对称加密/解密</a></li>
+                        <li><a href="/shaencrypt/">SHA/SHA256加密</a></li>
+                        <li><a href="/allencrypt/">散列/哈希加密大全</a></li>
+                        <li><a href="/morse/">摩尔斯电码加解密</a></li>
+                        <li><a href="/password/">密码生成器</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/uuid/">UUID在线生成</a></li>
+                        <li><a href="/guid/">GUID在线生成</a></li>
+                        <li><a href="/qrcode/" style="color:#f00">二维码生成器</a></li>
+                        <li><a href="/barcode/">条形码生成器</a></li>
+                        <!-- <li><a href="/ip2long/">IP/数字地址转换</a></li> -->
+                        <li><a href="/img2base64/"> 图片转Base64</a></li>
+                        <li><a href="/utf8/">UTF-8转GBK</a></li>
+                        <li><a href="/unicode/">Unicode/ASCII转换</a></li>
+                        <li><a href="/ascii/">ASCII编码/解码</a></li>
+                        <li><a href="/urlencode/">URL编码/解码</a></li>
+                        <li><a href="/keyboardcode/">KeyCode键盘按键码</a></li>
+                        <li><a href="/androidkeycode/">Android按键码</a></li>
+                        <li><a href="/keyboardtest/">键盘测试工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">文本数字<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/editor/">Html在线编辑器</a></li>
+                        <li><a href="/autoformat/" style="color:#f30"> 文章自动排版</a></li>
+                        <li><a href="/jianfan/">简繁字体转换</a></li>
+                        <li><a href="/pinyin/">汉字转为拼音</a></li>
+                        <li><a href="/huoxingwen/">火星文转换器</a></li>
+                        <li><a href="/txtreplace/">文本内容替换</a></li>
+                        <li><a href="/textdiff/"> 文本内容对比</a></li>
+                        <li><a href="/txtcount/">在线统计字数工具</a></li>
+                        <li><a href="/quchong/">内容去重工具</a></li>
+                        <li><a href="/wenzitexiao/">文字特效工具</a></li>
+                        <li><a href="/zipstringtext/">字符串文本压缩工具</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/camelcase/" style="color:blue">驼峰与下划线互转</a></li>
+                        <li><a href="/quanbaojiao/">全角半角转换</a></li>
+                        <li><a href="/enlower/">英文字母大小写转换</a></li>
+                        <li><a href="/rmbdaxie/">人民币大写转换工具</a></li>
+                        <li><a href="/random/">随机数生成器</a></li>
+                        <li><a href="/timestamp/"> 时间戳在线转换</a></li>
+                        <li><a href="/hexconvert/">常用进制转换工具</a></li>
+                        <li><a href="/hexrgb/"> RGB颜色在线转换</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">网络<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/websocket/">Websocket测试</a></li>
+                        <li><a href="/browserinfo/">获取浏览器信息</a></li>
+                        <li><a href="/dns/">公共DNS</a></li>
+                        <li><a href="/alldns/">各地区公共DNS</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">站长<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/htaccess2nginx/" style="color:green">htaccess转nginx</a></li>
+                        <li><a href="/shortcut/">生成桌面快捷方式</a></li>
+                        <li><a href="/px2rem/">rem与px转换工具</a></li>
+                        <li><a href="/favicon/">在线制作ico图标</a></li>
+                        <li><a href="/createmeta/">生成网页Meta标签</a></li>
+                        <li><a href="/refresh/">在线定时刷新网址</a></li>
+                        <li><a href="/tiaoseban/">在线调色板</a></li>
+                        </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">计算<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/nianlvli/">利率计算器在线</a></li>
+                        <li><a href="/subnetmask/">子网掩码计算器</a></li>
+                        <li><a href="/calculator/">在线科学计算器</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">其他<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/tuya/">在线涂鸦画板</a></li>
+                        <li><a href="/shizhong/">在线时钟</a></li>
+                        <li><a href="/timezone/">时区在线转换</a></li>
+                        <li><a href="/capital/">世界各国首都查询</a></li>
+                        <li><a href="/currency/">世界各地货币查询</a></li>
+                        <li><a href="/areacode/">世界各国区号时差查询</a></li>
+                        <li><a href="/jieri/">世界节日查询</a></li>
+                        <li><a href="/shaoshuminzu/">全国少数民族分布查询</a></li>
+                        <li><a href="/chaodai/">中国历史朝代时间查询表</a></li>
+                        <li><a href="/tesufuhao/">特殊符号大全</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">对照列表<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/useragent/">常用User-Agent</a></li>
+                        <li><a href="/contenttype/">Content-Type对照表</a></li>
+                        <li><a href="/requestmethod/">Request请求大全</a></li>
+                        <li><a href="/httpheader/">HTTP请求头大全</a></li>
+                        <li><a href="/pagecode/"> HTTP状态码</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/asciicode/">ASCII对照表</a></li>
+                        <li><a href="/htmlescapechar/">HTML特殊字符转义</a></li>
+                        <li><a href="/ports/">常见端口大全</a></li>
+                        <li><a href="/bootstrapicon/">Bootstrap字体图标</a></li>
+                        <li><a href="/androidmanifest/"> Android Manifest权限大全</a></li>
+                        <li><a href="/linuxcmd/">Linux常用命令大全</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script>var _hmt=_hmt||[];!function(){var e=document.createElement("script");e.src="https://hm.baidu.com/hm.js?3cac3b804824023eab6a7154c37a23c1";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}()</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T510L8HTF9"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-T510L8HTF9")</script>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col10main">
+                <div class="accordion" id="accordion2">
+                    <div class="accordion-group">
+                        <ul class="nav nav-tabs hbflag">
+                            <li role="presentation" class="active"><a href="/md5/">MD5加密工具</a></li>
+                            <li role="presentation"><a href="/urlcode/">URL网址16进制加密</a></li>
+                            <li role="presentation"><a href="/urlthunder/">迅雷旋风URL加解密</a></li>
+                            <li role="presentation"><a href="/base64/"> Base64加密/解密</a></li>
+                            <li role="presentation"><a href="/escape/">Escape加密/解密</a></li>
+                        </ul>
+                        <div class="panel">
+                            <form id="form1" class="form-horizontal" onsubmit="calcMd5();return false;">
+                                <div class="form-group">
+                                    <div class="col-sm-12"><textarea class="form-control" id="txt_md5" name="txt_md5"
+                                            rows="10" placeholder="要加密的字符串"></textarea></div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="col-sm-12 text-center"><button class="btn btn-success" type="button" onclick="calcMd5()">MD5加密</button><span id="copyallcode" class="btn btn-default"
+                                            data-clipboard-target="#result">复制</span><button type="button"
+                                            class="btn btn-default" onclick="ClearAll()">清空</button></div>
+                                </div><div class="form-group" id="md5-result-group" style="display:none;">
+                                    <div class="col-sm-12 text-left">
+                                        <pre style="display: block;"><code id="result" class="hljs yaml"><span class="hljs-number">32</span><span class="hljs-string">位大写：</span><strong><span class="hljs-string" id="md532_d"></span></strong>
+<span class="hljs-number">32</span><span class="hljs-string">位小写：</span><strong><span class="hljs-string" id="md532_x"></span></strong>
+<span class="hljs-number">16</span><span class="hljs-string">位大写：</span><strong><span class="hljs-string" id="md516_d"></span></strong>
+<span class="hljs-number">16</span><span class="hljs-string">位小写：</span><strong><span class="hljs-string" id="md516_x"></span></strong>
+</code></pre>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="alert alert alert-success alert-dismissible">
+                        <h4>MD5加密</h4>
+                        <p>MD5加密是一种不可逆的加密算法,可根据加密值比较结果是否相等，MD5在线加密工具为您提供MD5在线加密,MD5加密工具,不可逆加密,16位及32位加密工具,实现32位大小写加密和16位大小写加密,可根据不同md5加密需求,选择不同的加密算法，MD5能够生成数据或文件的“数字指纹”，就像每个人都有自己独一无二的指纹一样，MD5生成的这个“数字指纹”也是独一无二的，可以用来验证数据或文件的一致性。本站不会记录您的任何信息,请放心使用。
+                        </p>
+                    </div>
+                    <div class="accordion-group"> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script/jquery-1.11.3.min.js" type="text/javascript"></script>
+    <script src="/static/script/bootstrap.min.js" type="text/javascript"></script>
+    <script src="/static/script/tool.js" type="text/javascript"></script>
+    <script src="/static/script/hightout.js"></script>
+    <script>is_show();</script><div class="container" id="foot-history">
+    <div class="row">
+        <div class="col-md-12"><span>您的足迹：</span><span id="visit_history"></span></div>
+        <div class="col-md-12" style="margin-top:10px"><!-- 广告区1 --></div>
+    </div>
+</div>
+    <div class="copyright" id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12"><span>Copyright ©<span id="copyright-year">2026</span><script>document.getElementById("copyright-year").textContent=new Date().getFullYear();</script> <a href="/">在线工具箱</a></span></div>
+        </div>
+    </div>
+</div>
+<a class="gotop" href="#top" title="返回顶部" style="display: none;"><span class="arrow"></span><span
+        class="arrow lit"></span></a>
+    <script src="/static/script/encrypt/md5.js" type="text/javascript"></script>
+    <script>
+    function calcMd5() {
+        var text = $("#txt_md5").val();
+        if (!text) {
+            pcjson_com_msg($("#txt_md5"), "请输入要加密的字符串");
+            $("#txt_md5").focus();
+            return;
+        }
+        var md532 = CryptoJS.MD5(text).toString();
+        var md516 = md532.substring(8, 24);
+        $("#md532_d").text(md532.toUpperCase());
+        $("#md532_x").text(md532.toLowerCase());
+        $("#md516_d").text(md516.toUpperCase());
+        $("#md516_x").text(md516.toLowerCase());
+        $("#md5-result-group").show();
+        $("pre").show();
+    }
+    function ClearAll() {
+        $("#txt_md5").val("").focus();
+        $("#md532_d, #md532_x, #md516_d, #md516_x").text("");
+        $("#md5-result-group").hide();
+    }
+    </script>
+</body>
+
+</html>

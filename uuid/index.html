@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>UUID在线生成器-在线工具箱</title>
+    <meta name="applicable-device" content="pc,mobile" />
+    <meta http-equiv="Cache-Control" content="no-transform" />
+    <meta http-equiv="Cache-Control" content="no-siteapp" />
+    <meta name="keywords" content="UUID,UUID在线生成器,guid生成,在线guid" />
+    <meta name="description" content="uuid在线生成器为您提供uuid,uuid在线生成器,在线uuid,在线生成uuid,uuid生成工具,生成uuid,uuid生成器,批量生成uuid,uuid批量生成,全局唯一标识符生成,globally unique identifier生成等" />
+    <meta name="renderer" content="webkit" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="/favicon.ico" mce_href="/favicon.ico" type="image/x-icon" />
+    <link href="/static/style/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/static/style/tool.css" rel="stylesheet" type="text/css" />
+    <!--[if lt IE 9]><script src="//apps.bdimg.com/libs/html5shiv/3.7/html5shiv.min.js"></script><script src="//apps.bdimg.com/libs/respond.js/1.4.2/respond.min.js"></script><![endif]--><!---->
+</head>
+
+<body><div class="navbar navbar-default navbar-static-top navbar-fixed-top">
+    <div class="jz container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                    aria-expanded="false" aria-controls="navbar"><span class="sr-only">在线工具箱</span> <span
+                    class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+            <a class="navbar-brand" href="/" title="在线工具箱"><em class="logo_ico glyphicon glyphicon-wrench"></em>在线工具箱</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse" role="navigation">
+            <ul class="nav navbar-nav" id="top_menu">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">JSON工具<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/json/">Json超级工具</a></li>
+                        <!-- <li><a href="/jsonview/">Json格式化</a></li> -->
+                        <li><a href="/jsonudview/"> Json格式化(上下)</a></li>
+                        <li><a href="/jsonlrview/">Json格式化(左右)</a></li>
+                        <li><a href="/jsonzip/">Json在线压缩转义</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/json2cs/">Json生成C#实体类</a></li>
+                        <li><a href="/json2java/"> Json生成Java实体类</a></li>
+                        <li><a href="/json2go/">Json生成Go结构体</a></li>
+                        <li><a href="/sql2java/">SQL转Java实体类</a></li>
+                        <li><a href="/json2xml/">XML和Json在线互转</a></li>
+                        <li><a href="/excel2json/">Excel/CSV转Json格式</a></li>
+                        <li><a href="/json2excel/">Json转Excel/CSV格式</a></li>
+                        <li><a href="/json2get/">JSON和GET参数互转</a></li>
+                        <li><a href="/json2yaml/">JSON转YAML</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">格式化转换<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/formathtml/">HTML格式化/压缩</a></li>
+                        <li><a href="/formatcss/" style="color:#f30"> CSS格式化/压缩</a></li>
+                        <li><a href="/formatjs/">JS格式化/压缩</a></li>
+                        <li><a href="/endecodejs/">JS加密/解密</a></li>
+                        <li><a href="/confundirjs/"> JS代码混合加密</a></li>
+                        <li><a href="/formatsql/">SQL压缩/格式化</a></li>
+                        <li><a href="/formatphp/">PHP代码格式化工具</a></li>
+                        <li><a href="/formatxml/">XML压缩/格式化 </a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/htmloutjs/" style="color:#f30">Html/JS互转</a></li>
+                        <li><a href="/htmlescape/"> Html转义工具</a></li>
+                        <li><a href="/html2cj/"> Html转C#/JSP</a></li>
+                        <li><a href="/html2php/">Html转PHP代码</a></li>
+                        <li><a href="/html2all/">Html转ASP/Perl</a></li>
+                        <li><a href="/htmlfromcsv/">Excel转HTML表格</a></li>
+                        <li><a href="/htmltable/">Html表格生成器</a></li>
+                        <li><a href="/htmlmarkdown/">HTML/MarkDown互转</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/regex/" style="color:green">正则表达式测试工具</a></li>
+                        <li><a href="/regexcode/">正则生成代码</a></li>
+                        <li><a href="/formatfilter/">Html过滤工具</a></li>
+                        <li><a href="/runjs/">运行Js/html/css</a></li>
+                        <li><a href="/xpath/">Xpath工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">加解密编码<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/md5/">MD5加密工具</a></li>
+                        <li><a href="/urlcode/">URL网址16进制加密</a></li>
+                        <li><a href="/urlthunder/">迅雷旋风URL加解密</a></li>
+                        <li><a href="/base64/"> Base64加密/解密</a></li>
+                        <li><a href="/escape/">Escape加密/解密</a></li>
+                        <li><a href="/deencrypt/">对称加密/解密</a></li>
+                        <li><a href="/shaencrypt/">SHA/SHA256加密</a></li>
+                        <li><a href="/allencrypt/">散列/哈希加密大全</a></li>
+                        <li><a href="/morse/">摩尔斯电码加解密</a></li>
+                        <li><a href="/password/">密码生成器</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/uuid/">UUID在线生成</a></li>
+                        <li><a href="/guid/">GUID在线生成</a></li>
+                        <li><a href="/qrcode/" style="color:#f00">二维码生成器</a></li>
+                        <li><a href="/barcode/">条形码生成器</a></li>
+                        <!-- <li><a href="/ip2long/">IP/数字地址转换</a></li> -->
+                        <li><a href="/img2base64/"> 图片转Base64</a></li>
+                        <li><a href="/utf8/">UTF-8转GBK</a></li>
+                        <li><a href="/unicode/">Unicode/ASCII转换</a></li>
+                        <li><a href="/ascii/">ASCII编码/解码</a></li>
+                        <li><a href="/urlencode/">URL编码/解码</a></li>
+                        <li><a href="/keyboardcode/">KeyCode键盘按键码</a></li>
+                        <li><a href="/androidkeycode/">Android按键码</a></li>
+                        <li><a href="/keyboardtest/">键盘测试工具</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">文本数字<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/editor/">Html在线编辑器</a></li>
+                        <li><a href="/autoformat/" style="color:#f30"> 文章自动排版</a></li>
+                        <li><a href="/jianfan/">简繁字体转换</a></li>
+                        <li><a href="/pinyin/">汉字转为拼音</a></li>
+                        <li><a href="/huoxingwen/">火星文转换器</a></li>
+                        <li><a href="/txtreplace/">文本内容替换</a></li>
+                        <li><a href="/textdiff/"> 文本内容对比</a></li>
+                        <li><a href="/txtcount/">在线统计字数工具</a></li>
+                        <li><a href="/quchong/">内容去重工具</a></li>
+                        <li><a href="/wenzitexiao/">文字特效工具</a></li>
+                        <li><a href="/zipstringtext/">字符串文本压缩工具</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/camelcase/" style="color:blue">驼峰与下划线互转</a></li>
+                        <li><a href="/quanbaojiao/">全角半角转换</a></li>
+                        <li><a href="/enlower/">英文字母大小写转换</a></li>
+                        <li><a href="/rmbdaxie/">人民币大写转换工具</a></li>
+                        <li><a href="/random/">随机数生成器</a></li>
+                        <li><a href="/timestamp/"> 时间戳在线转换</a></li>
+                        <li><a href="/hexconvert/">常用进制转换工具</a></li>
+                        <li><a href="/hexrgb/"> RGB颜色在线转换</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">网络<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/websocket/">Websocket测试</a></li>
+                        <li><a href="/browserinfo/">获取浏览器信息</a></li>
+                        <li><a href="/dns/">公共DNS</a></li>
+                        <li><a href="/alldns/">各地区公共DNS</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">站长<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu ul-list">
+                        <li><a href="/htaccess2nginx/" style="color:green">htaccess转nginx</a></li>
+                        <li><a href="/shortcut/">生成桌面快捷方式</a></li>
+                        <li><a href="/px2rem/">rem与px转换工具</a></li>
+                        <li><a href="/favicon/">在线制作ico图标</a></li>
+                        <li><a href="/createmeta/">生成网页Meta标签</a></li>
+                        <li><a href="/refresh/">在线定时刷新网址</a></li>
+                        <li><a href="/tiaoseban/">在线调色板</a></li>
+                        </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">计算<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/nianlvli/">利率计算器在线</a></li>
+                        <li><a href="/subnetmask/">子网掩码计算器</a></li>
+                        <li><a href="/calculator/">在线科学计算器</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">其他<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/tuya/">在线涂鸦画板</a></li>
+                        <li><a href="/shizhong/">在线时钟</a></li>
+                        <li><a href="/timezone/">时区在线转换</a></li>
+                        <li><a href="/capital/">世界各国首都查询</a></li>
+                        <li><a href="/currency/">世界各地货币查询</a></li>
+                        <li><a href="/areacode/">世界各国区号时差查询</a></li>
+                        <li><a href="/jieri/">世界节日查询</a></li>
+                        <li><a href="/shaoshuminzu/">全国少数民族分布查询</a></li>
+                        <li><a href="/chaodai/">中国历史朝代时间查询表</a></li>
+                        <li><a href="/tesufuhao/">特殊符号大全</a></li>
+                    </ul>
+                <li class="dropdown">
+                <li class="dropdown"><a href="/" class="dropdown-toggle" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false">对照列表<span
+                        class="caret"></span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/useragent/">常用User-Agent</a></li>
+                        <li><a href="/contenttype/">Content-Type对照表</a></li>
+                        <li><a href="/requestmethod/">Request请求大全</a></li>
+                        <li><a href="/httpheader/">HTTP请求头大全</a></li>
+                        <li><a href="/pagecode/"> HTTP状态码</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a href="/asciicode/">ASCII对照表</a></li>
+                        <li><a href="/htmlescapechar/">HTML特殊字符转义</a></li>
+                        <li><a href="/ports/">常见端口大全</a></li>
+                        <li><a href="/bootstrapicon/">Bootstrap字体图标</a></li>
+                        <li><a href="/androidmanifest/"> Android Manifest权限大全</a></li>
+                        <li><a href="/linuxcmd/">Linux常用命令大全</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script>var _hmt=_hmt||[];!function(){var e=document.createElement("script");e.src="https://hm.baidu.com/hm.js?3cac3b804824023eab6a7154c37a23c1";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}()</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T510L8HTF9"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-T510L8HTF9")</script>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col10main">
+                <div class="accordion" id="accordion2">
+                    <div class="accordion-group">
+                        <ul class="nav nav-tabs hbflag">
+                            <li role="presentation"><a href="/password/">密码生成器</a></li>
+                            <li role="presentation" class="active"><a href="/uuid/">UUID在线生成</a></li>
+                            <li role="presentation"><a href="/guid/">GUID在线生成</a></li>
+                            <li role="presentation"><a href="/htpasswd/">htpasswd生成</a></li>
+                            <li role="presentation"><a href="/barcode/">条形码生成器</a></li>
+                            <li role="presentation"><a href="/qrcode/">二维码生成器</a></li>
+                            <li role="presentation"><a href="/ip2long/">IP/数字地址转换</a></li>
+                        </ul>
+                        <div class="panel">
+                            <form id="form1" class="form-horizontal" onsubmit="generateUuid();return false;">
+                                <div class="form-group"><label class="col-sm-2 control-label">生成UUID的个数：</label>
+                                    <div class="col-sm-10"><select name="uuid_number" class="form-control"><option value="1" selected>1个</option><option value="2">2个</option><option value="3">3个</option><option value="4">4个</option><option value="5">5个</option><option value="6">6个</option><option value="7">7个</option><option value="8">8个</option><option value="9">9个</option><option value="10">10个</option><option value="11">11个</option><option value="12">12个</option><option value="13">13个</option><option value="14">14个</option><option value="15">15个</option><option value="16">16个</option><option value="17">17个</option><option value="18">18个</option><option value="19">19个</option><option value="20">20个</option><option value="21">21个</option><option value="22">22个</option><option value="23">23个</option><option value="24">24个</option><option value="25">25个</option><option value="26">26个</option><option value="27">27个</option><option value="28">28个</option><option value="29">29个</option><option value="30">30个</option><option value="31">31个</option><option value="32">32个</option><option value="33">33个</option><option value="34">34个</option><option value="35">35个</option><option value="36">36个</option><option value="37">37个</option><option value="38">38个</option><option value="39">39个</option><option value="40">40个</option><option value="41">41个</option><option value="42">42个</option><option value="43">43个</option><option value="44">44个</option><option value="45">45个</option><option value="46">46个</option><option value="47">47个</option><option value="48">48个</option><option value="49">49个</option><option value="50">50个</option><option value="51">51个</option><option value="52">52个</option><option value="53">53个</option><option value="54">54个</option><option value="55">55个</option><option value="56">56个</option><option value="57">57个</option><option value="58">58个</option><option value="59">59个</option><option value="60">60个</option><option value="61">61个</option><option value="62">62个</option><option value="63">63个</option><option value="64">64个</option><option value="65">65个</option><option value="66">66个</option><option value="67">67个</option><option value="68">68个</option><option value="69">69个</option><option value="70">70个</option><option value="71">71个</option><option value="72">72个</option><option value="73">73个</option><option value="74">74个</option><option value="75">75个</option><option value="76">76个</option><option value="77">77个</option><option value="78">78个</option><option value="79">79个</option><option value="80">80个</option><option value="81">81个</option><option value="82">82个</option><option value="83">83个</option><option value="84">84个</option><option value="85">85个</option><option value="86">86个</option><option value="87">87个</option><option value="88">88个</option><option value="89">89个</option><option value="90">90个</option><option value="91">91个</option><option value="92">92个</option><option value="93">93个</option><option value="94">94个</option><option value="95">95个</option><option value="96">96个</option><option value="97">97个</option><option value="98">98个</option><option value="99">99个</option></select></div>
+                                </div>
+                                <div class="form-group"><label class="col-sm-2 control-label">UUID大小写：</label>
+                                    <div class="col-sm-10"><select name="uuid_letter" class="form-control">
+                                            <option value="2"  selected>uuid小写</option>
+                                            <option value="1" >UUID大写</option>
+                                        </select></div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="col-sm-12 text-center"><input type="button" onclick="generateUuid();" value="生成UUID" class="btn btn-success" /><span id="copyallcode"
+                                            class="btn btn-default" data-clipboard-target="#result">复制结果</span><input
+                                            type="button" onclick="$('#result').empty();" value="清空"
+                                            class="btn btn-default" /></div>
+                                </div>
+                                <div class="alert alert-info alert-dismissible text-center line-24" id="result"></div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="accordion-group">
+                        <div class="in collapse bs-docs-demoexample">
+                            <h4>什么是UUID</h4>
+                            <p>UUID 是 通用唯一识别码（Universally Unique
+                                Identifier）的缩写，是一种软件建构的标准，亦为开放软件基金会组织在分布式计算环境领域的一部分。UUID是一个128比特的数值，这个数值可以通过一定的算法计算出来。为了提高效率，常用的UUID可缩短至16位。UUID用来识别属性类型，在所有空间和时间上被视为唯一的标识。一般来说，可以保证这个值是真正唯一的任何地方产生的任意一个UUID都不会有相同的值。使用UUID的一个好处是可以为新的服务创建新的标识符。标准的UUID格式为：xxxxxxxx-xxxx-xxxx-xxxxxx-xxxxxxxxxx(8-4-4-4-12)。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="accordion-group"> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script/jquery-1.11.3.min.js" type="text/javascript"></script>
+    <script src="/static/script/bootstrap.min.js" type="text/javascript"></script>
+    <script src="/static/script/tool.js" type="text/javascript"></script>
+    <script>is_show();</script><div class="container" id="foot-history">
+    <div class="row">
+        <div class="col-md-12"><span>您的足迹：</span><span id="visit_history"></span></div>
+        <div class="col-md-12" style="margin-top:10px"><!-- 广告区1 --></div>
+    </div>
+</div>
+    <div class="copyright" id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12"><span>Copyright ©<span id="copyright-year">2026</span><script>document.getElementById("copyright-year").textContent=new Date().getFullYear();</script> <a href="/">在线工具箱</a></span></div>
+        </div>
+    </div>
+</div>
+<a class="gotop" href="#top" title="返回顶部" style="display: none;"><span class="arrow"></span><span
+        class="arrow lit"></span></a>
+    <script>
+function createUuidV4() {
+    if (window.crypto && typeof window.crypto.randomUUID === "function") {
+        return window.crypto.randomUUID();
+    }
+    return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function (c) {
+        var r = Math.random() * 16 | 0;
+        var v = c === "x" ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+    });
+}
+function generateUuid() {
+    var count = parseInt($('select[name="uuid_number"]').val(), 10) || 1;
+    var letter = $('select[name="uuid_letter"]').val();
+    var list = [];
+    for (var i = 0; i < count; i++) {
+        var u = createUuidV4();
+        list.push(letter === "1" ? u.toUpperCase() : u.toLowerCase());
+    }
+    $("#result").html(list.join("<br />"));
+}
+$(function () { generateUuid(); });
+</script>
+</body>
+
+</html>
